@@ -147,24 +147,6 @@ function DashboardCard({ platformKey, isLoading, children }) {
         )}
       </div>
 
-      {/* Card Footer (Live Telemetry Bar) */}
-      <div className="mt-6 pt-3.5 border-t border-slate-800/80 flex items-center justify-between text-[11px] font-mono">
-        <div className="flex items-center gap-2">
-          <span
-            className={`h-1.5 w-1.5 rounded-full ${
-              isLoading
-                ? "bg-amber-400 animate-ping"
-                : "bg-emerald-400 animate-pulse shadow-[0_0_8px_rgba(52,211,153,0.8)]"
-            }`}
-          />
-          <span className="text-slate-400 tracking-wider">
-            {isLoading ? "SYNCING…" : "LIVE SYNC"}
-          </span>
-        </div>
-        <span className="text-slate-500 uppercase tracking-widest text-[10px]">
-          UPDATED DAILY
-        </span>
-      </div>
     </Tilt>
   );
 }
@@ -241,7 +223,6 @@ export default function Profile() {
           following: 8,
           totalStars: 0,
           totalCommits: 349,
-          public_gists: 0,
           location: "Pune, India",
         });
       })
@@ -426,12 +407,6 @@ export default function Profile() {
                   <span className="text-slate-400">Followers / Following</span>
                   <span className="text-slate-200 font-semibold">
                     {github.followers ?? 10} / {github.following ?? 8}
-                  </span>
-                </div>
-                <div className="flex justify-between items-center text-xs font-mono">
-                  <span className="text-slate-400">Public Gists</span>
-                  <span className="text-slate-200 font-semibold">
-                    {github.public_gists ?? 0}
                   </span>
                 </div>
                 {github.location && (

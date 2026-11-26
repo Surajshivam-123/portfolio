@@ -311,7 +311,6 @@ export default function App() {
 
   const navItems = [
     { href: "#hero", label: "Home" },
-    { href: "#about", label: "About" },
     { href: "#projects", label: "Projects" },
     { href: "#profile", label: "Profile" },
     { href: "#experience", label: "Experience" },
